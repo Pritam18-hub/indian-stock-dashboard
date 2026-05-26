@@ -1,0 +1,107 @@
+[
+    {
+        "timestamp": "23:22:16",
+        "agent": "Orchestrator",
+        "message": "Verifying directory nodes..."
+    },
+    {
+        "timestamp": "23:22:16",
+        "agent": "Orchestrator",
+        "message": "Spinning up Agent 1 (Nifty Fetcher)..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 1 (Nifty Fetcher)",
+        "message": "Initializing SmartAPI client connection..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 1 (Nifty Fetcher)",
+        "message": "SmartAPI credentials missing. Falling back to secure, real-time market data stream."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 1 (Nifty Fetcher)",
+        "message": "Fetching Nifty 50 spot and index metrics..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 1 (Nifty Fetcher)",
+        "message": "Successfully wrote market data to D:\\AI_Projects\\indian_stock_dashboard\\data\\gainers_losers.json"
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Spinning up Agent 2 (Headline Fetcher)..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 2 (Headline Fetcher)",
+        "message": "Connecting to Indian Financial News feeds..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 2 (Headline Fetcher)",
+        "message": "Successfully wrote headlines to D:\\AI_Projects\\indian_stock_dashboard\\data\\headlines.json"
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Spinning up Agent 3 (IPO Fetcher)..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 3 (IPO Fetcher)",
+        "message": "Scanning SEBI Red Herring Prospectuses & NSE/BSE upcoming listings..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 3 (IPO Fetcher)",
+        "message": "Successfully wrote IPO data to D:\\AI_Projects\\indian_stock_dashboard\\data\\upcoming_ipos.json"
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Spinning up Agent 4 (Sentiment Analyzer)..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 4 (Sentiment Analyzer)",
+        "message": "Aggregating market data, news sentiment, and primary market signals..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 4 (Sentiment Analyzer)",
+        "message": "Analysis complete. Appended mandatory SEBI Disclaimer."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 4 (Sentiment Analyzer)",
+        "message": "Successfully wrote sentiment data to D:\\AI_Projects\\indian_stock_dashboard\\data\\sentiment.json"
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Compiling execution telemetry logs..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Spinning up Agent 5 (Dashboard Builder)..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 5 (Dashboard Builder)",
+        "message": "Consolidating datasets from Agents 1, 2, 3, and 4..."
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Agent 5 (Dashboard Builder)",
+        "message": "Successfully created styled dashboard at D:\\AI_Projects\\indian_stock_dashboard\\index.html!"
+    },
+    {
+        "timestamp": "23:22:17",
+        "agent": "Orchestrator",
+        "message": "Swarm mission completed successfully. Generation complete."
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "company": "Rajnandini Fashion Limited (SME)",
+        "open_date": "26 May 2026",
+        "close_date": "29 May 2026",
+        "listing_date": "03 June 2026",
+        "status": "Currently Open",
+        "badge": "Open",
+        "price_band": "\u20b995 - \u20b9100",
+        "issue_size": "\u20b925.50 Cr",
+        "source": "NSE SME",
+        "source_link": "https://www.chittorgarh.com/ipo/rajnandini-fashion-ipo/"
+    },
+    {
+        "company": "SMR Jewels Limited (SME)",
+        "open_date": "26 May 2026",
+        "close_date": "29 May 2026",
+        "listing_date": "03 June 2026",
+        "status": "Currently Open",
+        "badge": "Open",
+        "price_band": "\u20b945 - \u20b948",
+        "issue_size": "\u20b915.80 Cr",
+        "source": "BSE SME",
+        "source_link": "https://www.chittorgarh.com/ipo/smr-jewels-ipo/"
+    },
+    {
+        "company": "Merritronix Limited (SME)",
+        "open_date": "01 June 2026",
+        "close_date": "03 June 2026",
+        "listing_date": "08 June 2026",
+        "status": "Upcoming",
+        "badge": "Upcoming",
+        "price_band": "\u20b9120 - \u20b9128",
+        "issue_size": "\u20b942.20 Cr",
+        "source": "NSE SME",
+        "source_link": "https://www.chittorgarh.com/ipo/merritronix-ipo/"
+    }
+]
